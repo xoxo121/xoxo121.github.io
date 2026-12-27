@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" id="top">
   <head>
     <meta charset="utf-8">
 
@@ -27,166 +27,260 @@
 
     <meta
       name="description"
-      content="Rahul Vimalkanth is an undergraduate researcher at IIT Madras working on embodied AI, robotics, robot learning, computer vision, memory-centric AI, and neurosymbolic reasoning."
+      content="Rahul Vimalkanth is an undergraduate researcher in Electrical Engineering at IIT Madras working on embodied AI, robot learning, computer vision, memory-centric AI systems, and neurosymbolic reasoning."
     >
-
     <meta
       name="keywords"
-      content="Rahul Vimalkanth, Rahul V Vimalkanth, IIT Madras, Robotics, Embodied AI, Robot Learning, Computer Vision, Neurosymbolic AI, Memory Architectures, Gaussian Splatting"
+      content="Rahul Vimalkanth, Rahul V Vimalkanth, IIT Madras, Embodied AI, Robotics, Robot Learning, Vision-Language-Action Models, Computer Vision, Neurosymbolic AI, Memory Architectures, 3D Gaussian Splatting"
     >
-
     <meta name="author" content="Rahul Vimalkanth">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f6">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111317">
 
     <link rel="canonical" href="https://xoxo121.github.io/">
+
+    <!-- Non-blocking Google Fonts for faster Largest Contentful Paint -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap"
+    >
 
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
     <link rel="stylesheet" type="text/css" href="css/home.css">
 
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="images/favicon/favicon-32x32.png"
-    >
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="16x16"
-      href="images/favicon/favicon-16x16.png"
-    >
-    <link
-      rel="apple-touch-icon"
-      href="images/favicon/apple-touch-icon.png"
-    >
-    <link
-      rel="shortcut icon"
-      href="images/favicon/favicon.ico"
-    >
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="images/favicon/android-chrome-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico">
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile">
+    <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Rahul Vimalkanth">
     <meta property="og:url" content="https://xoxo121.github.io/">
     <meta property="og:title" content="Rahul Vimalkanth">
-
     <meta
       property="og:description"
-      content="Personal website of Rahul Vimalkanth, an undergraduate researcher at IIT Madras working on embodied AI, robotics, robot learning, computer vision, and neurosymbolic AI."
+      content="Undergraduate researcher at IIT Madras working on embodied AI, robotics, robot learning, computer vision, memory-centric AI, and neurosymbolic systems."
     >
-
-    <meta
-      property="og:image"
-      content="https://xoxo121.github.io/images/headshots/rahul.jpg"
-    >
-    <meta
-      property="og:image:secure_url"
-      content="https://xoxo121.github.io/images/headshots/rahul.jpg"
-    >
+    <meta property="og:image" content="https://xoxo121.github.io/images/headshots/rahul.jpg">
+    <meta property="og:image:secure_url" content="https://xoxo121.github.io/images/headshots/rahul.jpg">
     <meta property="og:image:type" content="image/jpeg">
-    <meta
-      property="og:image:alt"
-      content="Rahul Vimalkanth"
-    >
-
+    <meta property="og:image:width" content="850">
+    <meta property="og:image:height" content="1514">
+    <meta property="og:image:alt" content="Portrait of Rahul Vimalkanth">
     <meta property="profile:first_name" content="Rahul">
     <meta property="profile:last_name" content="Vimalkanth">
 
-    <!-- Twitter -->
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Rahul Vimalkanth">
-
     <meta
       name="twitter:description"
-      content="Personal website of Rahul Vimalkanth, an undergraduate researcher at IIT Madras working on embodied AI, robotics, robot learning, computer vision, and neurosymbolic AI."
+      content="Undergraduate researcher at IIT Madras working on embodied AI, robotics, robot learning, computer vision, memory-centric AI, and neurosymbolic systems."
     >
+    <meta name="twitter:image" content="https://xoxo121.github.io/images/headshots/rahul.jpg">
+    <meta name="twitter:image:alt" content="Portrait of Rahul Vimalkanth">
 
-    <meta
-      name="twitter:image"
-      content="https://xoxo121.github.io/images/headshots/rahul.jpg"
-    >
-    <meta
-      name="twitter:image:alt"
-      content="Rahul Vimalkanth"
-    >
-
-    <!-- Person structured data -->
+    <!-- Unified Schema.org @graph (WebSite + ProfilePage + Person + ScholarlyArticles) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "@id": "https://xoxo121.github.io/#rahul-vimalkanth",
-      "name": "Rahul Vimalkanth",
-      "givenName": "Rahul",
-      "familyName": "Vimalkanth",
-      "url": "https://xoxo121.github.io/",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://xoxo121.github.io/"
-      },
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://xoxo121.github.io/images/headshots/rahul.jpg",
-        "contentUrl": "https://xoxo121.github.io/images/headshots/rahul.jpg",
-        "caption": "Rahul Vimalkanth"
-      },
-      "jobTitle": "Undergraduate Researcher",
-      "description": "Rahul Vimalkanth is an undergraduate researcher at IIT Madras working on embodied AI, robotics, robot learning, computer vision, memory-centric AI systems, and neurosymbolic reasoning.",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "Indian Institute of Technology Madras",
-        "alternateName": "IIT Madras",
-        "url": "https://www.iitm.ac.in/"
-      },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Indian Institute of Technology Madras",
-        "alternateName": "IIT Madras",
-        "url": "https://www.iitm.ac.in/"
-      },
-      "email": "mailto:rahulvimalkanth@gmail.com",
-      "sameAs": [
-        "https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en",
-        "https://www.linkedin.com/in/rahul-vimalkanth-13686728b/",
-        "https://github.com/xoxo121"
-      ],
-      "knowsAbout": [
-        "Embodied AI",
-        "Robot Learning",
-        "Robotics",
-        "Vision-Language-Action Models",
-        "Long-Horizon Manipulation",
-        "Computer Vision",
-        "Visual Navigation",
-        "Visuomotor Control",
-        "Neurosymbolic Reasoning",
-        "Motion Planning",
-        "World Models",
-        "Memory Architectures",
-        "Gaussian Splatting"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://xoxo121.github.io/#website",
+          "url": "https://xoxo121.github.io/",
+          "name": "Rahul Vimalkanth",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://xoxo121.github.io/#rahul-vimalkanth"
+          }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://xoxo121.github.io/#profile-page",
+          "url": "https://xoxo121.github.io/",
+          "name": "Rahul Vimalkanth",
+          "isPartOf": {
+            "@id": "https://xoxo121.github.io/#website"
+          },
+          "about": {
+            "@id": "https://xoxo121.github.io/#rahul-vimalkanth"
+          },
+          "mainEntity": {
+            "@id": "https://xoxo121.github.io/#rahul-vimalkanth"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://xoxo121.github.io/images/headshots/rahul.jpg",
+            "width": 850,
+            "height": 1514
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://xoxo121.github.io/#rahul-vimalkanth",
+          "name": "Rahul Vimalkanth",
+          "givenName": "Rahul",
+          "familyName": "Vimalkanth",
+          "url": "https://xoxo121.github.io/",
+          "mainEntityOfPage": {
+            "@id": "https://xoxo121.github.io/#profile-page"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "url": "https://xoxo121.github.io/images/headshots/rahul.jpg",
+            "contentUrl": "https://xoxo121.github.io/images/headshots/rahul.jpg",
+            "width": 850,
+            "height": 1514,
+            "caption": "Rahul Vimalkanth"
+          },
+          "jobTitle": "Undergraduate Researcher",
+          "description": "Rahul Vimalkanth is an undergraduate researcher in Electrical Engineering at IIT Madras working on embodied AI, robotics, robot learning, computer vision, memory-centric AI systems, and neurosymbolic reasoning.",
+          "affiliation": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Indian Institute of Technology Madras",
+              "alternateName": "IIT Madras",
+              "url": "https://www.iitm.ac.in/"
+            },
+            {
+              "@type": "ResearchOrganization",
+              "name": "INSPIRE Lab, IIT Madras",
+              "url": "https://niravatgit.github.io/INSPIRELab/index.html"
+            },
+            {
+              "@type": "ResearchOrganization",
+              "name": "AI Institute (AIISC), University of South Carolina",
+              "url": "https://ai.cse.sc.edu/"
+            },
+            {
+              "@type": "Organization",
+              "name": "Pathway",
+              "url": "https://pathway.com/"
+            }
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Indian Institute of Technology Madras",
+            "alternateName": "IIT Madras",
+            "url": "https://www.iitm.ac.in/"
+          },
+          "email": "mailto:rahulvimalkanth@gmail.com",
+          "sameAs": [
+            "https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en",
+            "https://www.linkedin.com/in/rahul-vimalkanth-13686728b/",
+            "https://github.com/xoxo121"
+          ],
+          "knowsAbout": [
+            "Embodied AI",
+            "Robot Learning",
+            "Robotics",
+            "Vision-Language-Action Models",
+            "Long-Horizon Manipulation",
+            "Computer Vision",
+            "Computational Imaging",
+            "Visual Navigation",
+            "Visuomotor Control",
+            "Neurosymbolic Reasoning",
+            "Multi-Manipulator Motion Planning",
+            "World Models",
+            "Memory Architectures",
+            "3D Gaussian Splatting"
+          ]
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://xoxo121.github.io/#paper-house-rules",
+          "headline": "House Rules: A Benchmark for Agents under Changing Requirements",
+          "name": "House Rules: A Benchmark for Agents under Changing Requirements",
+          "url": "https://openreview.net/forum?id=9gw03JpKK4",
+          "sameAs": "https://openreview.net/forum?id=9gw03JpKK4",
+          "datePublished": "2026",
+          "image": "https://xoxo121.github.io/images/research/house_rules_constructor.png",
+          "author": [
+            { "@id": "https://xoxo121.github.io/#rahul-vimalkanth" },
+            { "@type": "Person", "name": "Harsh Sharma" },
+            { "@type": "Person", "name": "Vedant Khandelwal" },
+            { "@type": "Person", "name": "Amit Sheth", "url": "https://amit.aiisc.ai/" }
+          ],
+          "isPartOf": {
+            "@type": "PublicationEvent",
+            "name": "NEmo: Neuro-Symbolic Embodied Intelligence Workshop, Conference on Neural Information Processing Systems (NeurIPS 2026)"
+          },
+          "description": "A benchmark across ALFWorld, CookingWorld, and ScienceWorld for evaluating interactive agents when rules, constraints, and preferences change mid-episode through natural language."
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://xoxo121.github.io/#paper-lensless-gaze",
+          "headline": "Lensless Gaze Is Not Private by Default: Auditing Identity Leakage Across Disclosure Surfaces",
+          "name": "Lensless Gaze Is Not Private by Default: Auditing Identity Leakage Across Disclosure Surfaces",
+          "url": "https://arxiv.org/abs/2609.09188",
+          "sameAs": "https://arxiv.org/abs/2609.09188",
+          "datePublished": "2026",
+          "image": "https://xoxo121.github.io/images/research/lensless_gaze_triplet.png",
+          "author": [
+            { "@id": "https://xoxo121.github.io/#rahul-vimalkanth" },
+            { "@type": "Person", "name": "Kaushik Mitra", "url": "https://www.ee.iitm.ac.in/kmitra/" }
+          ],
+          "isPartOf": {
+            "@type": "PublicationEvent",
+            "name": "PFATCV Workshop, European Conference on Computer Vision (ECCV 2026)"
+          },
+          "description": "An analytical framework for auditing identity leakage in lensless gaze sensing across optical measurement, digital representation, storage, and output disclosure surfaces, showing that visually unintelligible lensless measurements remain highly identifying."
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://xoxo121.github.io/#paper-multi-manipulator",
+          "headline": "Coupling-Aware Planner Exploration for Shared-Workspace Multi-Manipulator Motion Planning",
+          "name": "Coupling-Aware Planner Exploration for Shared-Workspace Multi-Manipulator Motion Planning",
+          "url": "https://engrxiv.org/preprint/view/8134",
+          "sameAs": "https://engrxiv.org/preprint/view/8134",
+          "datePublished": "2026",
+          "image": "https://xoxo121.github.io/images/research/multi_manipulator_teaser.jpg",
+          "author": [
+            { "@id": "https://xoxo121.github.io/#rahul-vimalkanth" }
+          ],
+          "isPartOf": {
+            "@type": "PublicationEvent",
+            "name": "Xplore: Exploration in Robotics Workshop, IEEE International Conference on Robotics and Automation (ICRA 2026)"
+          },
+          "description": "A coupling-aware planner selection study for shared-workspace multi-manipulator motion planning examining decoupled, hybrid, and joint-space planning under interaction uncertainty."
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "@id": "https://xoxo121.github.io/#paper-financial-rag",
+          "headline": "Enhancing Financial RAG with Agentic AI and Multi-HyDE: A Novel Approach to Knowledge Retrieval and Hallucination Reduction",
+          "name": "Enhancing Financial RAG with Agentic AI and Multi-HyDE: A Novel Approach to Knowledge Retrieval and Hallucination Reduction",
+          "url": "https://arxiv.org/abs/2509.16369",
+          "sameAs": "https://arxiv.org/abs/2509.16369",
+          "datePublished": "2025",
+          "image": "https://xoxo121.github.io/images/research/emnlp2025.png",
+          "author": [
+            { "@type": "Person", "name": "A.G. Srinivasan" },
+            { "@type": "Person", "name": "R.J. George" },
+            { "@type": "Person", "name": "J.K. Joe" },
+            { "@type": "Person", "name": "H. Kant" },
+            { "@type": "Person", "name": "H. M R" },
+            { "@type": "Person", "name": "S. Sundar" },
+            { "@type": "Person", "name": "S. Suresh" },
+            { "@id": "https://xoxo121.github.io/#rahul-vimalkanth" },
+            { "@type": "Person", "name": "Vijayavallabh" }
+          ],
+          "isPartOf": {
+            "@type": "PublicationEvent",
+            "name": "FinNLP Workshop, Conference on Empirical Methods in Natural Language Processing (EMNLP 2025)"
+          },
+          "description": "An agentic retrieval-augmented generation framework using Multi-HyDE and state machines for financial question answering."
+        }
       ]
-    }
-    </script>
-
-    <!-- Web page structured data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfilePage",
-      "@id": "https://xoxo121.github.io/#profile-page",
-      "url": "https://xoxo121.github.io/",
-      "name": "Rahul Vimalkanth",
-      "about": {
-        "@id": "https://xoxo121.github.io/#rahul-vimalkanth"
-      },
-      "mainEntity": {
-        "@id": "https://xoxo121.github.io/#rahul-vimalkanth"
-      },
-      "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://xoxo121.github.io/images/headshots/rahul.jpg"
-      }
     }
     </script>
   </head>
@@ -196,9 +290,17 @@
 
     <header class="site-header">
       <div class="site-header-inner">
-        <div class="site-header-content">
-          <div class="header-icons">
+        <div class="header-left">
+          <a class="site-brand" href="#top">Rahul Vimalkanth</a>
+          <nav class="site-nav" aria-label="Primary sections">
+            <a href="#news">News</a>
+            <a href="#research">Research</a>
+            <a href="#experience">Experience</a>
+          </nav>
+        </div>
 
+        <div class="header-right">
+          <div class="header-icons">
             <a
               href="mailto:rahulvimalkanth@gmail.com"
               title="Email"
@@ -245,6 +347,8 @@
               </svg>
             </a>
           </div>
+
+          <span class="header-divider" aria-hidden="true"></span>
 
           <button
             type="button"
@@ -305,986 +409,872 @@
       </div>
     </header>
 
-    <main
-      id="main-content"
-      class="site-main"
-      itemscope
-      itemtype="https://schema.org/Person"
-    >
-      <meta itemprop="name" content="Rahul Vimalkanth">
-      <link itemprop="url" href="https://xoxo121.github.io/">
+    <main id="main-content" class="site-main">
+      <!-- Profile / About -->
+      <section class="hero" aria-labelledby="profile-heading">
+        <div class="hero-bio prose">
+          <h1 class="profile-name" id="profile-heading">Rahul Vimalkanth</h1>
 
-      <table class="tbl tbl--page">
-        <tbody>
-          <tr class="cell-pad-0">
-            <td class="cell-pad-0">
+          <p>
+            <strong>
+              I am a final year undergraduate student in Electrical Engineering at
+              <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener">IIT Madras</a>.
+            </strong>
+            My research sits at the intersection of embodied AI, robot learning,
+            computer vision, and neurosymbolic systems, with a broader goal of
+            building intelligent systems that can perceive, reason, and act reliably
+            in the physical world. I am currently working in the
+            <a
+              href="https://niravatgit.github.io/INSPIRELab/index.html"
+              target="_blank"
+              rel="noopener"
+            >INSPIRE Lab</a>
+            on robot learning for long-horizon manipulation, focusing on failure
+            awareness and recovery for vision-language-action models.
+          </p>
 
-              <!-- Profile -->
-              <table class="tbl">
-                <tbody>
-                  <tr class="cell-pad-0">
+          <p>
+            This past summer I was a Software Engineering Intern at
+            <a href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a>,
+            building a semantic layout engine for responsive interface generation.
+          </p>
 
-                    <td class="cell-profile-photo">
-                      <div class="profile-photo-frame">
-                        <img
-                          class="profile-photo-img"
-                          itemprop="image"
-                          alt="Rahul Vimalkanth"
-                          title="Rahul Vimalkanth"
-                          src="images/headshots/rahul.jpg"
-                          fetchpriority="high"
-                          decoding="async"
-                        >
-                      </div>
-                    </td>
+          <p>
+            At IIT Madras I was a
+            <a
+              href="https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-launches-young-research-fellow-program-ug"
+              target="_blank"
+              rel="noopener"
+            >Young Research Fellow</a>
+            working on efficient vision models for industrial anomaly detection with
+            <a href="https://www.kla.com/" target="_blank" rel="noopener">KLA Corporation</a>,
+            and a researcher in the
+            <a href="https://www.ee.iitm.ac.in/comp_photolab/" target="_blank" rel="noopener">Computational Imaging Lab</a>
+            studying lensless gaze sensing and its privacy risks, both advised by
+            <a href="https://www.ee.iitm.ac.in/kmitra/" target="_blank" rel="noopener">Prof. Kaushik Mitra</a>.
+          </p>
 
-                    <td class="cell-profile-bio">
-                      <h1
-                        class="profile-name text-center"
-                        itemprop="name"
-                      >
-                        Rahul Vimalkanth
-                      </h1>
+          <p>
+            Previously, I worked with
+            <a href="https://cambum.net/PB/about-me.php" target="_blank" rel="noopener">Prof. Pradipta Biswas</a>
+            at the
+            <a
+              href="https://www.iisc.ac.in/academics/divisions/division-of-interdisciplinary-research/"
+              target="_blank"
+              rel="noopener"
+            >Robert Bosch Centre for Cyber-Physical Systems</a>,
+            <a href="https://www.iisc.ac.in/" target="_blank" rel="noopener">IISc Bangalore</a>,
+            on pose estimation with dynamic 3D Gaussian splats.
+          </p>
 
-                      <p>
-                        <strong>
-                          I am a final year undergraduate student in Electrical Engineering at
-                          <a href="https://www.iitm.ac.in/">IIT Madras</a>.
-                        </strong>
+          <div class="profile-links" aria-label="Profile links">
+            <a class="profile-link-chip" href="mailto:rahulvimalkanth@gmail.com">
+              <svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true">
+                <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/>
+              </svg>
+              Email
+            </a>
 
-                        My research sits at the intersection of embodied AI, robot learning,
-                        computer vision, and neurosymbolic systems, with a broader goal of
-                        building intelligent systems that can perceive, reason, and act reliably
-                        in the physical world. I am currently working in the
+            <a
+              class="profile-link-chip"
+              href="https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="5 49 374 414" fill="currentColor" aria-hidden="true">
+                <path d="M 343.75868,106.66243 V 79.430205 L 363.52365,63.999997 H 149.63354 L 20.476345,176.2736 h 85.656075 c -0.15534,2.12494 -0.21914,4.04644 -0.21914,6.22563 0,20.84472 7.2192,38.08662 21.67203,51.86089 14.45284,13.79702 32.25124,20.64784 53.32651,20.64784 4.92319,0 9.75059,-0.36794 14.43842,-1.02419 -2.90722,6.50082 -4.37457,12.52302 -4.37457,18.14228 0,9.87526 4.49924,20.4304 13.46715,31.6418 -39.23377,2.6705 -68.06112,9.73264 -86.43702,21.16322 -10.53108,6.49907 -19.000207,14.70396 -25.390349,24.5311 -6.390569,9.89933 -9.577754,20.51525 -9.577754,31.9616 0,9.64822 2.062375,18.33611 6.21907,26.06233 4.156694,7.7263 9.577757,14.07047 16.312223,18.98408 6.71825,4.96781 14.46899,9.10088 23.219,12.46874 8.73429,3.34378 17.40643,5.71858 26.06106,7.06258 8.62707,1.34222 17.20471,1.9985 25.70579,1.9985 13.46887,0 26.95353,-1.73428 40.54711,-5.18707 13.56165,-3.48461 26.28022,-8.64143 38.17105,-15.4927 11.85935,-6.80488 21.51545,-16.0865 28.9219,-27.7183 7.39024,-11.67998 11.09457,-24.80499 11.09457,-39.33613 0,-11.01584 -2.24964,-21.03852 -6.7502,-30.14073 -4.46864,-9.07202 -9.93785,-16.54102 -16.45271,-22.34403 -6.5008,-5.81263 -12.99987,-11.15539 -19.51512,-15.9679 -6.50083,-4.84488 -12.00021,-9.75058 -16.46884,-14.8129 -4.4848,-5.04657 -6.73444,-10.05419 -6.73444,-14.98395 0,-4.92145 1.73422,-9.67183 5.21588,-14.26559 3.45451,-4.6095 7.67376,-9.04795 12.60967,-13.30571 4.93756,-4.24944 9.87523,-8.96788 14.79665,-14.13302 4.92147,-5.14719 9.14072,-11.82739 12.60971,-20.00822 3.48467,-8.17907 5.20318,-17.44489 5.20318,-27.75679 0,-13.4527 -2.54714,-24.46065 -7.54735,-33.31348 -0.59369,-1.02243 -1.21757,-1.80338 -1.87511,-3.02225 l 56.90745,-46.672136 v 17.118526 c -7.39373,0.92969 -6.62422,5.34582 -6.62422,10.6352 v 128.66719 c 0,5.95832 4.8751,10.83382 10.83386,10.83382 h 3.98869 c 5.95835,0 10.83386,-4.87506 10.83386,-10.83382 V 117.29282 c 0,-5.27669 0.77741,-9.68801 -6.56167,-10.63039 z"/>
+              </svg>
+              Scholar
+            </a>
 
-                        <a
-                          href="https://niravatgit.github.io/INSPIRELab/index.html"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          INSPIRE Lab
-                        </a>
+            <a
+              class="profile-link-chip"
+              href="https://www.linkedin.com/in/rahul-vimalkanth-13686728b/"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              LinkedIn
+            </a>
 
-                        on robot learning for long-horizon manipulation, focusing on failure
-                        awareness and recovery for vision-language-action models.
-                      </p>
+            <a
+              class="profile-link-chip"
+              href="https://github.com/xoxo121"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.5 11.5 0 0 1 6.003 0c2.29-1.552 3.297-1.23 3.297-1.23.655 1.652.244 2.873.12 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.371.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
 
-                      <p>
-                        This past summer I was a Software Engineering Intern at
-                        <a href="https://www.adobe.com/">Adobe</a>,
-                        building a semantic layout engine for responsive interface generation.
-                      </p>
+        <figure class="hero-photo">
+          <div class="profile-photo-frame">
+            <img
+              class="profile-photo-img"
+              alt="Rahul Vimalkanth"
+              title="Rahul Vimalkanth"
+              src="images/headshots/rahul.jpg"
+              width="850"
+              height="1514"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+        </figure>
+      </section>
 
-                      <p>
-                        At IIT Madras I was a
-                        <a href="https://yrf.iitm.ac.in/index.php">
-                          Young Research Fellow
-                        </a>
+      <!-- News -->
+      <section id="news" class="content-section" aria-labelledby="news-heading">
+        <div class="section-header">
+          <h2 class="section-heading" id="news-heading">News</h2>
+        </div>
 
-                        working on efficient vision models for industrial anomaly detection with
+        <div class="news-list prose">
+          <div class="news-item">
+            <time class="news-date" datetime="2026-09">Sep 2026</time>
+            <span class="news-text">
+              Our work on
+              <a href="https://openreview.net/forum?id=9gw03JpKK4" target="_blank" rel="noopener">benchmarking agents under changing requirements</a>
+              was accepted to the
+              <a href="https://nemo.semantic.review/" target="_blank" rel="noopener">NEmo workshop</a>
+              at <strong>NeurIPS 2026</strong>.
+            </span>
+          </div>
 
-                        <a href="https://www.kla.com/">
-                          KLA Corporation
-                        </a>,
+          <div class="news-item">
+            <time class="news-date" datetime="2026-08">Aug 2026</time>
+            <span class="news-text">
+              Our work on
+              <a href="https://arxiv.org/abs/2609.09188" target="_blank" rel="noopener">identity leakage in lensless gaze sensing</a>
+              was accepted to the PFATCV workshop at
+              <strong>ECCV 2026</strong>.
+            </span>
+          </div>
 
-                        and a researcher in the
+          <div class="news-item">
+            <time class="news-date" datetime="2026-07">Jul 2026</time>
+            <span class="news-text">
+              Joined
+              <a href="https://pathway.com/" target="_blank" rel="noopener">Pathway</a>
+              as a Frontier AI Fellow to work on memory-centric AI systems and
+              long-horizon intelligence.
+            </span>
+          </div>
 
-                        <a href="https://www.ee.iitm.ac.in/comp_photolab/">
-                          Computational Imaging Lab
-                        </a>
+          <div class="news-item">
+            <time class="news-date" datetime="2026-05">May 2026</time>
+            <span class="news-text">
+              My work on
+              <a href="https://engrxiv.org/preprint/view/8134" target="_blank" rel="noopener">coupling-aware planner exploration</a>
+              for shared-workspace multi-manipulator motion
+              planning was accepted to the Xplore workshop at
+              <strong>ICRA 2026</strong>.
+            </span>
+          </div>
 
-                        studying lensless gaze sensing and its privacy risks, both advised by
+          <div class="news-item">
+            <time class="news-date" datetime="2025-12">Dec 2025</time>
+            <span class="news-text">
+              Served as Problem Statement Lead for an 8-member team at
+              <a href="https://www.interiit-techmeet.com/" target="_blank" rel="noopener">Inter-IIT Tech Meet 14.0</a>,
+              building a real-time agentic treasury
+              orchestration system.
+            </span>
+          </div>
 
-                        <a href="https://www.ee.iitm.ac.in/kmitra/">
-                          Prof. Kaushik Mitra
-                        </a>.
-                      </p>
+          <div class="news-item">
+            <time class="news-date" datetime="2025-09">Sep 2025</time>
+            <span class="news-text">
+              Our paper on
+              <a href="https://arxiv.org/abs/2509.16369" target="_blank" rel="noopener">agentic financial RAG with Multi-HyDE</a>
+              was accepted to the FinNLP workshop at
+              <strong>EMNLP 2025</strong>.
+            </span>
+          </div>
 
-                      <p>
-                        Previously, I worked with
+          <div class="news-item">
+            <time class="news-date" datetime="2025-08">Aug 2025</time>
+            <span class="news-text">
+              Selected as a
+              <a
+                href="https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-launches-young-research-fellow-program-ug"
+                target="_blank"
+                rel="noopener"
+              >Young Research Fellow</a>
+              at IIT Madras, working on efficient vision models
+              for industrial anomaly detection with
+              <a href="https://www.kla.com/" target="_blank" rel="noopener">KLA Corporation</a>.
+            </span>
+          </div>
+        </div>
+      </section>
 
-                        <a href="https://cambum.net/PB/about-me.php">
-                          Prof. Pradipta Biswas
-                        </a>
+      <!-- Research -->
+      <section id="research" class="content-section" aria-labelledby="research-heading">
+        <div class="section-header">
+          <h2 class="section-heading" id="research-heading">Research</h2>
+        </div>
 
-                        at the
+        <div class="section-lede prose">
+          <p class="research-lede">
+            I am broadly interested in embodied AI and robot learning,
+            with a focus on enabling agents to learn effective
+            representations from perception, reason over long-horizon
+            tasks, adapt across changing environments, and make reliable
+            decisions under partial observability and real-world
+            uncertainty.
+          </p>
 
-                        <a href="https://cps.iisc.ac.in/">
-                          Robert Bosch Centre for Cyber-Physical Systems
-                        </a>,
+          <p class="research-lede">
+            Papers and preprints are ordered by recency. Please see my
+            <a
+              href="https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en"
+              target="_blank"
+              rel="noopener"
+            >Google Scholar</a>
+            for a complete and up-to-date publication list.
+          </p>
+        </div>
 
-                        <a href="https://iisc.ac.in/">
-                          IISc Bangalore
-                        </a>,
-
-                        on pose estimation with dynamic 3D Gaussian splats.
-                      </p>
-
-                      <p class="text-center">
-                        <a href="mailto:rahulvimalkanth@gmail.com">
-                          Email
-                        </a>
-
-                        &nbsp;/&nbsp;
-
-                        <a
-                          href="https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en"
-                          itemprop="sameAs"
-                        >
-                          Scholar
-                        </a>
-
-                        &nbsp;/&nbsp;
-
-                        <a
-                          href="https://www.linkedin.com/in/rahul-vimalkanth-13686728b/"
-                          itemprop="sameAs"
-                        >
-                          LinkedIn
-                        </a>
-
-                        &nbsp;/&nbsp;
-
-                        <a
-                          href="https://github.com/xoxo121"
-                          itemprop="sameAs"
-                        >
-                          GitHub
-                        </a>
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-
-              <!-- News -->
-              <table
-                class="tbl tbl--page-spaced"
-                aria-labelledby="news-heading"
+        <div id="research-list" class="research-list">
+          <!-- House Rules -->
+          <article class="paper-entry">
+            <figure class="paper-media">
+              <button
+                type="button"
+                class="paper-figure-btn"
+                data-figure-src="images/research/house_rules_constructor.png"
+                data-figure-caption="House Rules: A Benchmark for Agents under Changing Requirements — Benchmark instance constructor and prefix feasibility validation."
+                aria-label="Inspect full-size figure for House Rules: A Benchmark for Agents under Changing Requirements"
               >
-                <tbody>
-                  <tr>
-                    <td class="cell-pad-0">
-
-                      <table class="tbl">
-                        <tbody>
-                          <tr class="cell-pad-0">
-                            <td class="section-label">
-                              <h2
-                                class="section-heading"
-                                id="news-heading"
-                              >
-                                News
-                              </h2>
-                            </td>
-                          </tr>
-                        </tbody>
-                      </table>
-
-                      <table class="tbl">
-                        <tbody>
-                          <tr>
-                            <td class="cell-lede">
-                              <div class="updates-card">
-                                <div class="updates-scroll">
-                                  <div class="news-list">
-
-                                    <div class="news-item">
-  <span class="news-date">Sep 2026</span>
-  <span class="news-text">
-    Our work,
-    <strong>House Rules: A Benchmark for Agents under Changing Requirements</strong>,
-    was accepted for an <strong>oral presentation</strong> at the
-    <a href="https://nemo.semantic.review/" target="_blank" rel="noopener">
-      NEmo workshop
-    </a>
-    at <strong>NeurIPS 2026</strong>!
-  </span>
-</div>
-
-                                    <div class="news-item">
-                                      <span class="news-date">
-                                        Aug 2026
-                                      </span>
-
-                                      <span class="news-text">
-                                        Our work on
-
-                                        <a
-                                          href="https://arxiv.org/abs/2609.09188"
-                                          target="_blank"
-                                          rel="noopener"
-                                        >
-                                          identity leakage in lensless gaze sensing
-                                        </a>
-
-                                        was accepted to the PFATCV workshop at
-                                        <strong>ECCV 2026</strong>!
-                                      </span>
-                                    </div>
-
-                                    <div class="news-item">
-                                      <span class="news-date">
-                                        Jul 2026
-                                      </span>
-
-                                      <span class="news-text">
-                                        Selected as an inaugural
-                                        <strong>Frontier AI Fellow</strong>
-                                        at
-
-                                        <a href="https://pathway.com/">
-                                          Pathway
-                                        </a>,
-
-                                        working on memory-centric AI systems and
-                                        long-horizon intelligence!
-                                      </span>
-                                    </div>
-
-                                    <div class="news-item">
-                                      <span class="news-date">
-                                        May 2026
-                                      </span>
-
-                                      <span class="news-text">
-                                        My work on
-
-                                        <a
-                                          href="https://engrxiv.org/preprint/view/8134"
-                                          target="_blank"
-                                          rel="noopener"
-                                        >
-                                          coupling-aware planner exploration
-                                        </a>
-
-                                        for shared-workspace multi-manipulator motion
-                                        planning was accepted to the Xplore workshop at
-                                        <strong>ICRA 2026</strong>!
-                                      </span>
-                                    </div>
-
-                                    <div class="news-item">
-                                      <span class="news-date">
-                                        Dec 2025
-                                      </span>
-
-                                      <span class="news-text">
-                                        Led a team of 8 as Problem Statement Lead at
-
-                                        <a href="https://interiit-tech.org/">
-                                          Inter-IIT Tech Meet 14.0
-                                        </a>,
-
-                                        building a real-time agentic treasury
-                                        orchestration system.
-                                      </span>
-                                    </div>
-
-                                    <div class="news-item">
-                                      <span class="news-date">
-                                        Sep 2025
-                                      </span>
-
-                                      <span class="news-text">
-                                        Our paper on
-
-                                        <a href="https://arxiv.org/abs/2509.16369">
-                                          agentic financial RAG with Multi-HyDE
-                                        </a>
-
-                                        was accepted to the FinNLP workshop at
-                                        <strong>EMNLP 2025</strong>!
-                                      </span>
-                                    </div>
-
-                                    <div class="news-item">
-                                      <span class="news-date">
-                                        Aug 2025
-                                      </span>
-
-                                      <span class="news-text">
-                                        Selected as a
-
-                                        <a href="https://yrf.iitm.ac.in/index.php">
-                                          Young Research Fellow
-                                        </a>
-
-                                        at IIT Madras, building efficient vision models
-                                        for industrial anomaly detection with
-
-                                        <a href="https://www.kla.com/">
-                                          KLA Corporation
-                                        </a>.
-                                      </span>
-                                    </div>
-
-                                  </div>
-                                </div>
-                              </div>
-                            </td>
-                          </tr>
-                        </tbody>
-                      </table>
-
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-
-              <!-- Research -->
-              <table class="tbl tbl--section-gap">
-                <tbody>
-                  <tr>
-                    <td class="section-label">
-                      <h2
-                        class="section-heading"
-                        id="research-heading"
-                      >
-                        Research
-                      </h2>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-lede">
-                      <p class="research-lede">
-                        I am broadly interested in embodied AI and robot learning,
-                        with a focus on enabling agents to learn effective
-                        representations from perception, reason over long-horizon
-                        tasks, adapt across changing environments, and make reliable
-                        decisions under partial observability and real-world
-                        uncertainty.
-                      </p>
-
-                      <p class="research-lede">
-                        Papers and preprints are ordered by recency. Please see my
-
-                        <a href="https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en">
-                          Google Scholar
-                        </a>
-
-                        for a complete and up-to-date publication list.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-
-              <div id="research-list">
-
-                <!-- Lensless Gaze -->
-                <table class="tbl tbl--surface tbl--pad-top">
-                  <tbody>
-                    <tr>
-                      <td class="cell-thumb">
-                        <img
-                          class="thumb-fill"
-                          src="images/research/lensless_gaze_triplet.png"
-                          alt="Original eye crop, simulated lensless measurement, and stored point spread function"
-                        >
-                      </td>
-
-                      <td width="75%" valign="middle">
-                        <a
-                          href="https://arxiv.org/abs/2609.09188"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          <span class="paper-title">
-                            Lensless Gaze Is Not Private by Default:
-                            Auditing Identity Leakage Across Disclosure Surfaces
-                          </span>
-                        </a>
-
-                        <br>
-
-                        <strong>Rahul Vimalkanth</strong>,
-                        Kaushik Mitra
-
-                        <br>
-
-                        <span class="conference-badge badge-eccv">
-                          ECCV 2026 W
-                        </span>
-
-                        <br>
-
-                        <a
-                          href="https://arxiv.org/abs/2609.09188"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          arXiv
-                        </a>
-
-                        <br>
-
-                        <span class="venue-note">
-                          PFATCV, European Conference on Computer Vision
-                        </span>
-
-                        <p>
-                          An analytical framework for auditing identity leakage in
-                          lensless gaze sensing across optical measurement, digital
-                          representation, storage, and output disclosure surfaces,
-                          showing that visually unintelligible lensless measurements
-                          remain highly identifying.
-                        </p>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <!-- Multi-Manipulator Motion Planning -->
-                <table class="tbl tbl--surface tbl--pad-top">
-                  <tbody>
-                    <tr>
-                      <td class="cell-thumb">
-                        <img
-                          class="thumb-fill"
-                          src="images/research/multi_manipulator_teaser.jpg"
-                          alt="Three manipulators executing overlapping trajectories in a shared workspace"
-                        >
-                      </td>
-
-                      <td width="75%" valign="middle">
-                        <a
-                          href="https://engrxiv.org/preprint/view/8134"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          <span class="paper-title">
-                            Coupling-Aware Planner Exploration for Shared-Workspace
-                            Multi-Manipulator Motion Planning
-                          </span>
-                        </a>
-
-                        <br>
-
-                        <strong>Rahul Vimalkanth</strong>
-
-                        <br>
-
-                        <span class="conference-badge badge-icra">
-                          ICRA 2026 W
-                        </span>
-
-                        <br>
-
-                        <a
-                          href="https://engrxiv.org/preprint/view/8134"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          Preprint
-                        </a>
-
-                        <br>
-
-                        <span class="venue-note">
-                          Xplore: Exploration in Robotics, IEEE International
-                          Conference on Robotics and Automation
-                        </span>
-
-                        <p>
-                          A coupling-aware planner selection study for shared-workspace
-                          multi-manipulator motion planning. The work examines when
-                          to rely on decoupled, hybrid, or joint-space planning under
-                          interaction uncertainty.
-                        </p>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                <!-- Financial RAG -->
-                <table class="tbl tbl--surface tbl--pad-top">
-                  <tbody>
-                    <tr>
-                      <td class="cell-thumb">
-                        <img
-                          class="thumb-fill"
-                          src="images/research/emnlp2025.png"
-                          alt="Agentic financial RAG with Multi-HyDE"
-                        >
-                      </td>
-
-                      <td width="75%" valign="middle">
-                        <a href="https://arxiv.org/abs/2509.16369">
-                          <span class="paper-title">
-                            Enhancing Financial RAG with Agentic AI and Multi-HyDE:
-                            A Novel Approach to Knowledge Retrieval and Hallucination
-                            Reduction
-                          </span>
-                        </a>
-
-                        <br>
-
-                        A.G. Srinivasan, R.J. George, J.K. Joe, H. Kant,
-                        H. M R, S. Sundar, S. Suresh,
-                        <strong>Rahul Vimalkanth</strong>, Vijayavallabh
-
-                        <br>
-
-                        <span class="conference-badge badge-emnlp">
-                          EMNLP 2025 W
-                        </span>
-
-                        <br>
-
-                        <a href="https://arxiv.org/abs/2509.16369">
-                          arXiv
-                        </a>
-
-                        <br>
-
-                        <span class="venue-note">
-                          FinNLP, Conference on Empirical Methods in Natural
-                          Language Processing
-                        </span>
-
-                        <p>
-                          An agentic retrieval-augmented generation framework using
-                          Multi-HyDE and state machines for financial question
-                          answering.
-                        </p>
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
+                <img
+                  src="images/research/house_rules_constructor.png"
+                  alt="House Rules benchmark constructor pipeline from source task to timed language and symbolic edits and prefix feasibility checks"
+                  width="1404"
+                  height="418"
+                  decoding="async"
+                >
+                <span class="figure-zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                </span>
+              </button>
+            </figure>
+
+            <div class="paper-body">
+              <h3 class="paper-title-heading">
+                <a
+                  class="paper-title-link"
+                  href="https://openreview.net/forum?id=9gw03JpKK4"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  House Rules: A Benchmark for Agents under Changing Requirements
+                </a>
+              </h3>
+
+              <p class="paper-authors">
+                <strong>Rahul Vimalkanth</strong>, Harsh Sharma, Vedant Khandelwal, Amit Sheth
+              </p>
+
+              <div class="paper-meta">
+                <span class="conference-badge badge-neurips">NeurIPS 2026 W</span>
+                <a
+                  class="paper-link-pill"
+                  href="https://openreview.net/forum?id=9gw03JpKK4"
+                  target="_blank"
+                  rel="noopener"
+                >OpenReview &#8599;</a>
               </div>
 
-              <!-- Experience -->
-              <table class="tbl tbl--section-gap">
-                <tbody>
-                  <tr>
-                    <td class="section-label">
-                      <h2
-                        class="section-heading"
-                        id="experience-heading"
-                      >
-                        Experience
-                      </h2>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+              <span class="venue-note">
+                NEmo: Neuro-Symbolic Embodied Intelligence, Conference on Neural Information Processing Systems (Oral)
+              </span>
 
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-lede">
-                      <p class="research-lede">
-                        Research and industry roles, ordered by recency.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+              <p class="paper-abstract">
+                A benchmark across ALFWorld, CookingWorld, and ScienceWorld for
+                evaluating interactive agents when rules, constraints, and
+                preferences change mid-episode through natural language. The
+                study compares task completion and constraint compliance across
+                reactive and planning baselines alongside symbolic shielding.
+              </p>
+            </div>
+          </article>
 
-              <!-- INSPIRE Lab -->
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-logo">
-                      <span class="logo-frame">
-                        <img
-                          src="images/experience/iitm.png"
-                          alt="IIT Madras logo"
-                        >
-                      </span>
-                    </td>
+          <!-- Lensless Gaze -->
+          <article class="paper-entry">
+            <figure class="paper-media">
+              <button
+                type="button"
+                class="paper-figure-btn"
+                data-figure-src="images/research/lensless_gaze_triplet.png"
+                data-figure-caption="Lensless Gaze Is Not Private by Default — Original eye crop, simulated lensless measurement, and stored point spread function."
+                aria-label="Inspect full-size figure for Lensless Gaze Is Not Private by Default"
+              >
+                <img
+                  src="images/research/lensless_gaze_triplet.png"
+                  alt="Original eye crop, simulated lensless measurement, and stored point spread function"
+                  width="1600"
+                  height="435"
+                  decoding="async"
+                >
+                <span class="figure-zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                </span>
+              </button>
+            </figure>
 
-                    <td width="75%" valign="middle">
-                      <span class="entry-role">
-                        Undergraduate Researcher
-                      </span>,
+            <div class="paper-body">
+              <h3 class="paper-title-heading">
+                <a
+                  class="paper-title-link"
+                  href="https://arxiv.org/abs/2609.09188"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Lensless Gaze Is Not Private by Default: Auditing Identity Leakage Across Disclosure Surfaces
+                </a>
+              </h3>
 
-                      <a
-                        href="https://niravatgit.github.io/INSPIRELab/index.html"
-                        target="_blank"
-                        rel="noopener"
-                      >
-                        INSPIRE Lab
-                      </a>,
+              <p class="paper-authors">
+                <strong>Rahul Vimalkanth</strong>, Kaushik Mitra
+              </p>
 
-                      <a href="https://www.iitm.ac.in/">
-                        IIT Madras
-                      </a>
+              <div class="paper-meta">
+                <span class="conference-badge badge-eccv">ECCV 2026 W</span>
+                <a
+                  class="paper-link-pill"
+                  href="https://arxiv.org/abs/2609.09188"
+                  target="_blank"
+                  rel="noopener"
+                >arXiv &#8599;</a>
+              </div>
 
-                      <br>
+              <span class="venue-note">
+                PFATCV, European Conference on Computer Vision
+              </span>
 
-                      <span class="entry-project">
-                        Advisors:
+              <p class="paper-abstract">
+                An analytical framework for auditing identity leakage in
+                lensless gaze sensing across optical measurement, digital
+                representation, storage, and output disclosure surfaces,
+                showing that visually unintelligible lensless measurements
+                remain highly identifying.
+              </p>
+            </div>
+          </article>
 
-                        <a
-                          href="https://www.patelnirav.com/work.html"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          Prof. Nirav Patel
-                        </a>,
+          <!-- Multi-Manipulator Motion Planning -->
+          <article class="paper-entry">
+            <figure class="paper-media">
+              <button
+                type="button"
+                class="paper-figure-btn paper-figure-btn--bleed"
+                data-figure-src="images/research/multi_manipulator_teaser.jpg"
+                data-figure-caption="Coupling-Aware Planner Exploration — Three manipulators executing overlapping trajectories in a shared workspace."
+                aria-label="Inspect full-size figure for Coupling-Aware Planner Exploration"
+              >
+                <img
+                  src="images/research/multi_manipulator_teaser.jpg"
+                  alt="Three manipulators executing overlapping trajectories in a shared workspace"
+                  width="1000"
+                  height="571"
+                  decoding="async"
+                >
+                <span class="figure-zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                </span>
+              </button>
+            </figure>
 
-                        <a
-                          href="https://asl-iitm.github.io/bijosebastian/"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          Prof. Bijo Sebastian
-                        </a>
-                      </span>
+            <div class="paper-body">
+              <h3 class="paper-title-heading">
+                <a
+                  class="paper-title-link"
+                  href="https://engrxiv.org/preprint/view/8134"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Coupling-Aware Planner Exploration for Shared-Workspace Multi-Manipulator Motion Planning
+                </a>
+              </h3>
 
-                      <p>
-                        Researching failure awareness and recovery for
-                        vision-language-action models in long-horizon robotic
-                        manipulation, with a focus on identifying execution failures,
-                        maintaining task-relevant state under partial observability,
-                        and enabling policies to recover from compounding errors
-                        across extended manipulation trajectories.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+              <p class="paper-authors">
+                <strong>Rahul Vimalkanth</strong>
+              </p>
 
-              <!-- Pathway -->
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-logo">
-                      <span class="logo-frame">
-                        <img
-                          src="images/experience/pathway.png"
-                          alt="Pathway logo"
-                        >
-                      </span>
-                    </td>
+              <div class="paper-meta">
+                <span class="conference-badge badge-icra">ICRA 2026 W</span>
+                <a
+                  class="paper-link-pill"
+                  href="https://engrxiv.org/preprint/view/8134"
+                  target="_blank"
+                  rel="noopener"
+                >Preprint &#8599;</a>
+              </div>
 
-                    <td width="75%" valign="middle">
-                      <span class="entry-role">
-                        Frontier AI Fellow
-                      </span>,
+              <span class="venue-note">
+                Xplore: Exploration in Robotics, IEEE International Conference on Robotics and Automation
+              </span>
 
-                      <a href="https://pathway.com/">
-                        Pathway
-                      </a>
+              <p class="paper-abstract">
+                A coupling-aware planner selection study for shared-workspace
+                multi-manipulator motion planning. The work examines when
+                to rely on decoupled, hybrid, or joint-space planning under
+                interaction uncertainty.
+              </p>
+            </div>
+          </article>
 
-                      <p>
-                        Researching memory architectures for long-context reasoning
-                        and long-horizon decision making. The work develops a unified
-                        state-update view of memory mechanisms spanning fast-weight
-                        programming, retrieval-augmented generation, linear attention,
-                        and test-time learning, and extends it to persistent memory
-                        for agentic and embodied systems.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+          <!-- Financial RAG -->
+          <article class="paper-entry">
+            <figure class="paper-media">
+              <button
+                type="button"
+                class="paper-figure-btn"
+                data-figure-src="images/research/emnlp2025.png"
+                data-figure-caption="Enhancing Financial RAG with Agentic AI and Multi-HyDE — System architecture."
+                aria-label="Inspect full-size figure for Enhancing Financial RAG with Agentic AI and Multi-HyDE"
+              >
+                <img
+                  src="images/research/emnlp2025.png"
+                  alt="Agentic financial RAG with Multi-HyDE architecture diagram"
+                  width="1916"
+                  height="678"
+                  decoding="async"
+                >
+                <span class="figure-zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 3 21 3 21 9"/>
+                    <polyline points="9 21 3 21 3 15"/>
+                    <line x1="21" y1="3" x2="14" y2="10"/>
+                    <line x1="3" y1="21" x2="10" y2="14"/>
+                  </svg>
+                </span>
+              </button>
+            </figure>
 
-              <!-- Adobe -->
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-logo">
-                      <span class="logo-frame">
-                        <img
-                          src="images/experience/adobe.png"
-                          alt="Adobe logo"
-                        >
-                      </span>
-                    </td>
+            <div class="paper-body">
+              <h3 class="paper-title-heading">
+                <a
+                  class="paper-title-link"
+                  href="https://arxiv.org/abs/2509.16369"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Enhancing Financial RAG with Agentic AI and Multi-HyDE: A Novel Approach to Knowledge Retrieval and Hallucination Reduction
+                </a>
+              </h3>
 
-                    <td width="75%" valign="middle">
-                      <span class="entry-role">
-                        Software Engineering Intern
-                      </span>,
+              <p class="paper-authors">
+                A.G. Srinivasan, R.J. George, J.K. Joe, H. Kant, H. M R, S. Sundar, S. Suresh,
+                <strong>Rahul Vimalkanth</strong>, Vijayavallabh
+              </p>
 
-                      <a href="https://www.adobe.com/">
-                        Adobe
-                      </a>
+              <div class="paper-meta">
+                <span class="conference-badge badge-emnlp">EMNLP 2025 W</span>
+                <a
+                  class="paper-link-pill"
+                  href="https://arxiv.org/abs/2509.16369"
+                  target="_blank"
+                  rel="noopener"
+                >arXiv &#8599;</a>
+              </div>
 
-                      <p>
-                        Built a semantic layout engine that generates responsive
-                        mobile interfaces in Adobe Captivate, combining graph-based
-                        document reasoning with deterministic geometric planning and
-                        bounded AI refinement to keep output predictable. Implemented
-                        across C++, TypeScript, React, and the browser rendering stack.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+              <span class="venue-note">
+                FinNLP, Conference on Empirical Methods in Natural Language Processing (Oral)
+              </span>
 
-              <!-- KLA -->
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-logo">
-                      <span class="logo-frame">
-                        <img
-                          src="images/experience/kla.png"
-                          alt="KLA Corporation logo"
-                        >
-                      </span>
-                    </td>
+              <p class="paper-abstract">
+                An agentic retrieval-augmented generation framework using
+                Multi-HyDE and state machines for financial question
+                answering.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
 
-                    <td width="75%" valign="middle">
-                      <span class="entry-role">
-                        Young Research Fellow
-                      </span>,
+      <!-- Experience -->
+      <section id="experience" class="content-section" aria-labelledby="experience-heading">
+        <div class="section-header">
+          <h2 class="section-heading" id="experience-heading">Experience</h2>
+        </div>
 
-                      <a href="https://www.iitm.ac.in/">
-                        IIT Madras
-                      </a>
+        <div class="section-lede">
+          <p class="research-lede">
+            Research and industry roles, ordered by recency.
+          </p>
+        </div>
 
-                      · in collaboration with
+        <div class="experience-list prose">
+          <!-- INSPIRE Lab -->
+          <article class="exp-entry">
+            <span class="logo-frame">
+              <img
+                src="images/experience/iitm.png"
+                alt="IIT Madras logo"
+                width="330"
+                height="330"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-                      <a href="https://www.kla.com/">
-                        KLA Corporation
-                      </a>
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">Undergraduate Researcher</span>,
+                <a
+                  href="https://niravatgit.github.io/INSPIRELab/index.html"
+                  target="_blank"
+                  rel="noopener"
+                >INSPIRE Lab</a>,
+                <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener">IIT Madras</a>
+              </p>
 
-                      <br>
+              <span class="entry-project">
+                Advisors:
+                <a
+                  href="https://www.patelnirav.com/work.html"
+                  target="_blank"
+                  rel="noopener"
+                >Prof. Nirav Patel</a>,
+                <a
+                  href="https://asl-iitm.github.io/bijosebastian/"
+                  target="_blank"
+                  rel="noopener"
+                >Prof. Bijo Sebastian</a>
+              </span>
 
-                      <span class="entry-project">
-                        Advisors:
+              <p class="exp-description">
+                Researching failure awareness and recovery for
+                vision-language-action models in long-horizon robotic
+                manipulation, with a focus on identifying execution failures,
+                maintaining task-relevant state under partial observability,
+                and enabling policies to recover from compounding errors
+                across extended manipulation trajectories.
+              </p>
+            </div>
+          </article>
 
-                        <a href="https://www.ee.iitm.ac.in/kmitra/">
-                          Prof. Kaushik Mitra
-                        </a>,
+          <!-- Pathway -->
+          <article class="exp-entry">
+            <span class="logo-frame logo-frame--bleed">
+              <img
+                src="images/experience/pathway.png"
+                alt="Pathway logo"
+                width="256"
+                height="256"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-                        <a
-                          href="https://www.linkedin.com/in/pramach2/"
-                          target="_blank"
-                          rel="noopener"
-                        >
-                          Dr. Pradeep Ramachandran
-                        </a>
-                      </span>
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">Frontier AI Fellow</span>,
+                <a href="https://pathway.com/" target="_blank" rel="noopener">Pathway</a>
+              </p>
 
-                      <p>
-                        Developed a knowledge-distillation framework for
-                        prototype-based industrial anomaly localization, jointly
-                        compressing the visual backbone and stored feature prototypes
-                        while preserving the fine-grained spatial information required
-                        for accurate defect localization. The approach enables
-                        substantially more efficient inference with minimal degradation
-                        in localization performance.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+              <p class="exp-description">
+                Researching memory architectures for long-context reasoning
+                and long-horizon decision making. The work develops a unified
+                state-update view of memory mechanisms spanning fast-weight
+                programming, retrieval-augmented generation, linear attention,
+                and test-time learning, and extends it to persistent memory
+                for agentic and embodied systems.
+              </p>
+            </div>
+          </article>
 
-              <!-- Computational Imaging Lab -->
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-logo">
-                      <span class="logo-frame">
-                        <img
-                          src="images/experience/iitm.png"
-                          alt="IIT Madras logo"
-                        >
-                      </span>
-                    </td>
+          <!-- Adobe -->
+          <article class="exp-entry">
+            <span class="logo-frame">
+              <img
+                src="images/experience/adobe.png"
+                alt="Adobe logo"
+                width="180"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-                    <td width="75%" valign="middle">
-                      <span class="entry-role">
-                        Undergraduate Researcher
-                      </span>,
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">Software Engineering Intern</span>,
+                <a href="https://www.adobe.com/" target="_blank" rel="noopener">Adobe</a>
+              </p>
 
-                      <a href="https://www.ee.iitm.ac.in/comp_photolab/">
-                        Computational Imaging Lab
-                      </a>,
+              <p class="exp-description">
+                Built a semantic layout engine that generates responsive
+                mobile interfaces in Adobe Captivate, combining graph-based
+                document reasoning with deterministic geometric planning and
+                bounded AI refinement to keep output predictable. Implemented
+                across C++, TypeScript, React, and the browser rendering stack.
+              </p>
+            </div>
+          </article>
 
-                      <a href="https://www.iitm.ac.in/">
-                        IIT Madras
-                      </a>
+          <!-- AIISC, University of South Carolina -->
+          <article class="exp-entry">
+            <span class="logo-frame logo-frame--bleed">
+              <img
+                src="images/experience/aiisc.png"
+                alt="University of South Carolina logo"
+                width="256"
+                height="256"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-                      <br>
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">Research Collaborator</span>,
+                <a
+                  href="https://ai.cse.sc.edu/"
+                  target="_blank"
+                  rel="noopener"
+                >AI Institute (AIISC)</a>,
+                <a
+                  href="https://sc.edu/"
+                  target="_blank"
+                  rel="noopener"
+                >University of South Carolina</a>
+              </p>
 
-                      <span class="entry-project">
-                        Advisor:
+              <span class="entry-project">
+                Advisor:
+                <a
+                  href="https://amit.aiisc.ai/"
+                  target="_blank"
+                  rel="noopener"
+                >Prof. Amit Sheth</a>
+              </span>
 
-                        <a href="https://www.ee.iitm.ac.in/kmitra/">
-                          Prof. Kaushik Mitra
-                        </a>
-                      </span>
+              <p class="exp-description">
+                Worked on incremental symbolic specification updates (EditSpec)
+                for interactive agents adapting to mid-task instruction changes
+                without retraining, and studied task feasibility and constraint
+                compliance under revised rules across interactive environments.
+              </p>
+            </div>
+          </article>
 
-                      <p>
-                        Developed a framework for auditing identity leakage in
-                        lensless gaze sensing across optical, representational,
-                        storage, and output surfaces, showing that visually
-                        unintelligible measurements remain highly identifying.
-                        Proposed a public-private feature representation that reduces
-                        identity leakage while preserving gaze estimation accuracy.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+          <!-- KLA -->
+          <article class="exp-entry">
+            <span class="logo-frame logo-frame--bleed">
+              <img
+                src="images/experience/kla.png"
+                alt="KLA Corporation logo"
+                width="600"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-              <!-- IISc -->
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-logo">
-                      <span class="logo-frame">
-                        <img
-                          src="images/experience/iisc.png"
-                          alt="Indian Institute of Science logo"
-                        >
-                      </span>
-                    </td>
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">Young Research Fellow</span>,
+                <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener">IIT Madras</a>
+                · in collaboration with
+                <a href="https://www.kla.com/" target="_blank" rel="noopener">KLA Corporation</a>
+              </p>
 
-                    <td width="75%" valign="middle">
-                      <span class="entry-role">
-                        Robotics Intern
-                      </span>,
+              <span class="entry-project">
+                Advisors:
+                <a href="https://www.ee.iitm.ac.in/kmitra/" target="_blank" rel="noopener">Prof. Kaushik Mitra</a>,
+                <a
+                  href="https://www.linkedin.com/in/pramach2/"
+                  target="_blank"
+                  rel="noopener"
+                >Dr. Pradeep Ramachandran</a>
+              </span>
 
-                      <a href="https://cps.iisc.ac.in/">
-                        Robert Bosch Centre for Cyber-Physical Systems
-                      </a>,
+              <p class="exp-description">
+                Developed a knowledge-distillation framework for
+                prototype-based industrial anomaly localization, jointly
+                compressing the visual backbone and stored feature prototypes
+                while preserving the fine-grained spatial information required
+                for accurate defect localization. The approach enables
+                substantially more efficient inference with minimal degradation
+                in localization performance.
+              </p>
+            </div>
+          </article>
 
-                      <a href="https://iisc.ac.in/">
-                        IISc Bangalore
-                      </a>
+          <!-- Computational Imaging Lab -->
+          <article class="exp-entry">
+            <span class="logo-frame">
+              <img
+                src="images/experience/iitm.png"
+                alt="IIT Madras logo"
+                width="330"
+                height="330"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-                      <br>
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">Undergraduate Researcher</span>,
+                <a href="https://www.ee.iitm.ac.in/comp_photolab/" target="_blank" rel="noopener">Computational Imaging Lab</a>,
+                <a href="https://www.iitm.ac.in/" target="_blank" rel="noopener">IIT Madras</a>
+              </p>
 
-                      <span class="entry-project">
-                        Advisor:
+              <span class="entry-project">
+                Advisor:
+                <a href="https://www.ee.iitm.ac.in/kmitra/" target="_blank" rel="noopener">Prof. Kaushik Mitra</a>
+              </span>
 
-                        <a href="https://cambum.net/PB/about-me.php">
-                          Prof. Pradipta Biswas
-                        </a>
-                      </span>
+              <p class="exp-description">
+                Developed a framework for auditing identity leakage in
+                lensless gaze sensing across optical, representational,
+                storage, and output surfaces, showing that visually
+                unintelligible measurements remain highly identifying.
+                Proposed a public-private feature representation that reduces
+                identity leakage while preserving gaze estimation accuracy.
+              </p>
+            </div>
+          </article>
 
-                      <p>
-                        Engineered a system for real-time pose estimation of dynamic
-                        objects from 3D Gaussian splats streamed by a single
-                        infrastructure camera, supporting robot motion planning in
-                        non-static scenes. Covered scene retrieval and
-                        six-degree-of-freedom tracking, and resulted in a technical
-                        paper.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+          <!-- IISc -->
+          <article class="exp-entry">
+            <span class="logo-frame">
+              <img
+                src="images/experience/iisc.png"
+                alt="Indian Institute of Science logo"
+                width="180"
+                height="180"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-              <!-- Tattvam -->
-              <table class="tbl tbl--surface">
-                <tbody>
-                  <tr>
-                    <td class="cell-logo">
-                      <span class="logo-frame">
-                        <img
-                          src="images/experience/tattvam.png"
-                          alt="Tattvam AI logo"
-                        >
-                      </span>
-                    </td>
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">Robotics Intern</span>,
+                <a
+                  href="https://www.iisc.ac.in/academics/divisions/division-of-interdisciplinary-research/"
+                  target="_blank"
+                  rel="noopener"
+                >Robert Bosch Centre for Cyber-Physical Systems</a>,
+                <a href="https://www.iisc.ac.in/" target="_blank" rel="noopener">IISc Bangalore</a>
+              </p>
 
-                    <td width="75%" valign="middle">
-                      <span class="entry-role">
-                        AI Intern
-                      </span>,
+              <span class="entry-project">
+                Advisor:
+                <a href="https://cambum.net/PB/about-me.php" target="_blank" rel="noopener">Prof. Pradipta Biswas</a>
+              </span>
 
-                      <a href="https://www.tattvamlabs.ai/">
-                        Tattvam AI
-                      </a>
+              <p class="exp-description">
+                Engineered a system for real-time pose estimation of dynamic
+                objects from 3D Gaussian splats streamed by a single
+                infrastructure camera, supporting robot motion planning in
+                non-static scenes. Covered scene retrieval and
+                six-degree-of-freedom tracking, and resulted in a technical
+                paper.
+              </p>
+            </div>
+          </article>
 
-                      <p>
-                        Investigated abstract reasoning and program synthesis on
-                        ARC-AGI benchmarks, which are designed to expose
-                        generalization failures beyond language-model pattern
-                        matching. Evaluated reasoning-oriented solution strategies
-                        and parameter-efficient fine-tuning for few-shot task
-                        adaptation.
-                      </p>
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+          <!-- Tattvam -->
+          <article class="exp-entry">
+            <span class="logo-frame logo-frame--bleed">
+              <img
+                src="images/experience/tattvam.png"
+                alt="Tattvam AI logo"
+                width="256"
+                height="256"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
 
-            </td>
-          </tr>
-        </tbody>
-      </table>
+            <div class="exp-body">
+              <p class="exp-header">
+                <span class="entry-role">AI Intern</span>,
+                <a href="https://www.tattvamlabs.ai/" target="_blank" rel="noopener">Tattvam AI</a>
+              </p>
+
+              <p class="exp-description">
+                Investigated abstract reasoning and program synthesis on
+                ARC-AGI benchmarks, which are designed to expose
+                generalization failures beyond language-model pattern
+                matching. Evaluated reasoning-oriented solution strategies
+                and parameter-efficient fine-tuning for few-shot task
+                adaptation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
-
-    <div class="site-icons-divider"></div>
-
-    <div class="site-icons-row">
-
-      <a
-        href="mailto:rahulvimalkanth@gmail.com"
-        title="Email"
-        aria-label="Email"
-      >
-        <svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true">
-          <path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/>
-        </svg>
-      </a>
-
-      <a
-        href="https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en"
-        title="Google Scholar"
-        aria-label="Google Scholar"
-        target="_blank"
-        rel="noopener"
-      >
-        <svg viewBox="5 49 374 414" fill="currentColor" aria-hidden="true">
-          <path d="M 343.75868,106.66243 V 79.430205 L 363.52365,63.999997 H 149.63354 L 20.476345,176.2736 h 85.656075 c -0.15534,2.12494 -0.21914,4.04644 -0.21914,6.22563 0,20.84472 7.2192,38.08662 21.67203,51.86089 14.45284,13.79702 32.25124,20.64784 53.32651,20.64784 4.92319,0 9.75059,-0.36794 14.43842,-1.02419 -2.90722,6.50082 -4.37457,12.52302 -4.37457,18.14228 0,9.87526 4.49924,20.4304 13.46715,31.6418 -39.23377,2.6705 -68.06112,9.73264 -86.43702,21.16322 -10.53108,6.49907 -19.000207,14.70396 -25.390349,24.5311 -6.390569,9.89933 -9.577754,20.51525 -9.577754,31.9616 0,9.64822 2.062375,18.33611 6.21907,26.06233 4.156694,7.7263 9.577757,14.07047 16.312223,18.98408 6.71825,4.96781 14.46899,9.10088 23.219,12.46874 8.73429,3.34378 17.40643,5.71858 26.06106,7.06258 8.62707,1.34222 17.20471,1.9985 25.70579,1.9985 13.46887,0 26.95353,-1.73428 40.54711,-5.18707 13.56165,-3.48461 26.28022,-8.64143 38.17105,-15.4927 11.85935,-6.80488 21.51545,-16.0865 28.9219,-27.7183 7.39024,-11.67998 11.09457,-24.80499 11.09457,-39.33613 0,-11.01584 -2.24964,-21.03852 -6.7502,-30.14073 -4.46864,-9.07202 -9.93785,-16.54102 -16.45271,-22.34403 -6.5008,-5.81263 -12.99987,-11.15539 -19.51512,-15.9679 -6.50083,-4.84488 -12.00021,-9.75058 -16.46884,-14.8129 -4.4848,-5.04657 -6.73444,-10.05419 -6.73444,-14.98395 0,-4.92145 1.73422,-9.67183 5.21588,-14.26559 3.45451,-4.6095 7.67376,-9.04795 12.60967,-13.30571 4.93756,-4.24944 9.87523,-8.96788 14.79665,-14.13302 4.92147,-5.14719 9.14072,-11.82739 12.60971,-20.00822 3.48467,-8.17907 5.20318,-17.44489 5.20318,-27.75679 0,-13.4527 -2.54714,-24.46065 -7.54735,-33.31348 -0.59369,-1.02243 -1.21757,-1.80338 -1.87511,-3.02225 l 56.90745,-46.672136 v 17.118526 c -7.39373,0.92969 -6.62422,5.34582 -6.62422,10.6352 v 128.66719 c 0,5.95832 4.8751,10.83382 10.83386,10.83382 h 3.98869 c 5.95835,0 10.83386,-4.87506 10.83386,-10.83382 V 117.29282 c 0,-5.27669 0.77741,-9.68801 -6.56167,-10.63039 z"/>
-        </svg>
-      </a>
-
-      <a
-        href="https://github.com/xoxo121"
-        title="GitHub"
-        aria-label="GitHub"
-        target="_blank"
-        rel="noopener"
-      >
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.305-5.467-1.334-5.467-5.93 0-1.31.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.5 11.5 0 0 1 6.003 0c2.29-1.552 3.297-1.23 3.297-1.23.655 1.652.244 2.873.12 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.371.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-        </svg>
-      </a>
-
-      <a
-        href="https://www.linkedin.com/in/rahul-vimalkanth-13686728b/"
-        title="LinkedIn"
-        aria-label="LinkedIn"
-        target="_blank"
-        rel="noopener"
-      >
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-        </svg>
-      </a>
-
-    </div>
 
     <footer class="site-footer">
       <div class="site-footer-inner">
-        <div class="site-footer-content">
-          <div class="footer-note">
-            © Copyright
-            <span id="footer-year"></span>
-            Rahul Vimalkanth. Hosted by GitHub Pages. Last updated
-            <span id="footer-updated"></span>.
-          </div>
+        <div class="footer-note">
+          © <span id="footer-year">2026</span> Rahul Vimalkanth · Hosted on GitHub Pages
+        </div>
+
+        <div class="footer-links">
+          <a href="mailto:rahulvimalkanth@gmail.com">Email</a>
+          <a
+            href="https://scholar.google.com/citations?user=9X5NC9wAAAAJ&hl=en"
+            target="_blank"
+            rel="noopener"
+          >Scholar</a>
+          <a
+            href="https://github.com/xoxo121"
+            target="_blank"
+            rel="noopener"
+          >GitHub</a>
+          <a
+            href="https://www.linkedin.com/in/rahul-vimalkanth-13686728b/"
+            target="_blank"
+            rel="noopener"
+          >LinkedIn</a>
         </div>
       </div>
     </footer>
+
+    <!-- Native dialog for inspecting full-resolution research figures -->
+    <dialog id="figure-dialog" class="figure-dialog" aria-labelledby="figure-dialog-caption">
+      <div class="figure-dialog-inner">
+        <div class="figure-dialog-stage">
+          <img id="figure-dialog-img" src="" alt="">
+        </div>
+        <div class="figure-dialog-bar">
+          <p id="figure-dialog-caption" class="figure-dialog-caption"></p>
+          <button type="button" id="figure-dialog-close" class="figure-dialog-close">
+            Close
+          </button>
+        </div>
+      </div>
+    </dialog>
 
     <script>
       (function () {
@@ -1295,24 +1285,16 @@
 
         var labels = {
           auto: "Theme: Auto",
-          light: "Theme: Day",
-          dark: "Theme: Night"
+          light: "Theme: Light",
+          dark: "Theme: Dark"
         };
 
         var btn = document.getElementById("theme-toggle");
-
         if (!btn) return;
 
         function apply(pref) {
-          var isDark =
-            pref === "dark" ||
-            (pref === "auto" && mql.matches);
-
-          root.setAttribute(
-            "data-theme",
-            isDark ? "dark" : "light"
-          );
-
+          var isDark = pref === "dark" || (pref === "auto" && mql.matches);
+          root.setAttribute("data-theme", isDark ? "dark" : "light");
           root.setAttribute("data-theme-pref", pref);
           btn.setAttribute("data-active", pref);
           btn.setAttribute("title", labels[pref]);
@@ -1322,21 +1304,14 @@
         apply(localStorage.getItem(STORAGE_KEY) || "auto");
 
         mql.addEventListener("change", function () {
-          if (
-            (localStorage.getItem(STORAGE_KEY) || "auto") ===
-            "auto"
-          ) {
+          if ((localStorage.getItem(STORAGE_KEY) || "auto") === "auto") {
             apply("auto");
           }
         });
 
         btn.addEventListener("click", function () {
-          var current =
-            localStorage.getItem(STORAGE_KEY) || "auto";
-
-          var next =
-            order[(order.indexOf(current) + 1) % order.length];
-
+          var current = localStorage.getItem(STORAGE_KEY) || "auto";
+          var next = order[(order.indexOf(current) + 1) % order.length];
           localStorage.setItem(STORAGE_KEY, next);
           apply(next);
         });
@@ -1344,23 +1319,68 @@
 
       (function () {
         var yearEl = document.getElementById("footer-year");
-        var updatedEl = document.getElementById("footer-updated");
         var modified = new Date(document.lastModified);
-
-        if (yearEl) {
+        if (yearEl && !isNaN(modified.getTime())) {
           yearEl.textContent = modified.getFullYear();
         }
 
-        if (updatedEl) {
-          updatedEl.textContent =
-            modified.toLocaleDateString("en-US", {
-              year: "numeric",
-              month: "long",
-              day: "numeric"
+        /* Active section indicator in top navigation */
+        var navLinks = Array.prototype.slice.call(
+          document.querySelectorAll(".site-nav a[href^='#']")
+        );
+        var sections = navLinks
+          .map(function (link) {
+            return document.querySelector(link.getAttribute("href"));
+          })
+          .filter(Boolean);
+
+        function updateActiveNav() {
+          if (!sections.length) return;
+          var threshold = 130;
+          var activeId = "";
+          for (var i = 0; i < sections.length; i++) {
+            if (sections[i].getBoundingClientRect().top <= threshold) {
+              activeId = "#" + sections[i].id;
+            }
+          }
+          navLinks.forEach(function (link) {
+            link.classList.toggle("is-active", link.getAttribute("href") === activeId);
+          });
+        }
+
+        window.addEventListener("scroll", updateActiveNav, { passive: true });
+        updateActiveNav();
+
+        /* Figure lightbox */
+        var dialog = document.getElementById("figure-dialog");
+        var dialogImg = document.getElementById("figure-dialog-img");
+        var dialogCaption = document.getElementById("figure-dialog-caption");
+        var closeBtn = document.getElementById("figure-dialog-close");
+
+        if (dialog && typeof dialog.showModal === "function") {
+          document.querySelectorAll(".paper-figure-btn").forEach(function (trigger) {
+            trigger.addEventListener("click", function () {
+              var src = trigger.getAttribute("data-figure-src");
+              var caption = trigger.getAttribute("data-figure-caption") || "";
+              var img = trigger.querySelector("img");
+              dialogImg.src = src;
+              dialogImg.alt = img ? img.alt : caption;
+              dialogCaption.textContent = caption;
+              dialog.showModal();
             });
+          });
+
+          closeBtn.addEventListener("click", function () {
+            dialog.close();
+          });
+
+          dialog.addEventListener("click", function (e) {
+            if (e.target === dialog) {
+              dialog.close();
+            }
+          });
         }
       })();
     </script>
-
   </body>
 </html>
